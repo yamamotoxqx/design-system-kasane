@@ -128,6 +128,7 @@ Values change with palette and theme. Always use them by token name.
 | `--focus` | Focus ring | `:focus-visible` |
 | `--notice-head` | Notice heading | Text colour in light, accent in dark |
 | `--ok` / `--ok-soft` | Success text / surface | Done, Saved |
+| `--warning` / `--warning-soft` | Warning text / surface | Deadline is near, caution before an action that can't be undone |
 | `--danger` / `--danger-soft` | Error and delete text / surface | Delete button, input errors |
 | `--info` / `--info-soft` | Info text / surface | Supplementary notices |
 
@@ -139,7 +140,7 @@ Pairings are fixed. Do not use any pairing not in this table.
 | `--surface-3` | `--ink` |
 | `--accent` | `--on-accent` |
 | `--accent-soft` | `--accent-ink` |
-| `--ok-soft` / `--danger-soft` / `--info-soft` | `--ok` / `--danger` / `--info` |
+| `--ok-soft` / `--warning-soft` / `--danger-soft` / `--info-soft` | `--ok` / `--warning` / `--danger` / `--info` |
 
 ### Palettes
 

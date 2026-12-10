@@ -56,7 +56,9 @@ page('with-ai', 'Claude Code や Codex などの AI にUIを作ってもらう�
   + sec('画面を撮って確かめる', '<p>スクリーンショットを撮れる AI(Playwright やブラウザを操作できるもの)には、作った画面をライト・ダーク、パソコン・スマートフォンの幅で撮って見直すよう、仕様書で指示しています。文字の切れや重なり、読みにくい色の組み合わせ、部品の大きさのばらつきなど、ルールでは見つけにくい崩れを拾えます。撮れない環境では、撮れなかったことを報告するよう書いてあります。</p>'))
 
 page('updates', 'Kasane の変更の記録です。',
-  sec('2026年11月', '<ul class="log">'
+  sec('2026年12月', '<ul class="log">'
+      '<li><time class="k-num">12.10</time><div><b>警告の色を追加</b><span>状態の色に、琥珀色の警告(<code>--warning</code> / <code>--warning-soft</code>)を加えました。どのパレットでも同じ値で、薄い面の上で 4.5:1 以上あります。<a href="#color">カラー</a></span></div></li></ul>')
+  +   sec('2026年11月', '<ul class="log">'
       '<li><time class="k-num">11.26</time><div><b>アカウントの表示を追加</b><span>右上のアバターから、右に出るパネルで今のアカウント、切り替え、ログアウトを扱う形を決めました。<a href="#account">アカウント</a></span></div></li>'
       '<li><time class="k-num">11.26</time><div><b>同じトーストをまとめる</b><span>同じ内容で重要性の低いトーストが続くときは、1つにまとめて「×2」のように回数を出すようにしました。<a href="#dialog">ダイアログとトースト</a></span></div></li>'
       '<li><time class="k-num">11.25</time><div><b>React と Vue の部品、日付の入力欄、自動で消えるトースト</b><span>React と Vue から Kasane の部品を使える kasane-react と kasane-vue を出しました。日付と時刻、期間、単位付きの数字、検索の入力欄を加え、トーストは決まった時間で自動で消えるようになりました。<a href="#frameworks">React と Vue</a></span></div></li>'

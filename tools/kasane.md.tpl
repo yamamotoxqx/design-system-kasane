@@ -128,6 +128,7 @@ JavaScript から色を変えるときは `Kasane.setAccent("ai")`、トース�
 | `--focus` | フォーカスのリング | `:focus-visible` |
 | `--notice-head` | お知らせの見出し | ライトでは文字色、ダークではアクセント色 |
 | `--ok` / `--ok-soft` | 成功の文字 / 面 | 完了、保存しました |
+| `--warning` / `--warning-soft` | 警告の文字 / 面 | 期限が近い、元に戻せない操作の前の注意 |
 | `--danger` / `--danger-soft` | エラー・削除の文字 / 面 | 削除ボタン、入力エラー |
 | `--info` / `--info-soft` | 情報の文字 / 面 | 補足のお知らせ |
 
@@ -139,7 +140,7 @@ JavaScript から色を変えるときは `Kasane.setAccent("ai")`、トース�
 | `--surface-3` | `--ink` |
 | `--accent` | `--on-accent` |
 | `--accent-soft` | `--accent-ink` |
-| `--ok-soft` / `--danger-soft` / `--info-soft` | `--ok` / `--danger` / `--info` |
+| `--ok-soft` / `--warning-soft` / `--danger-soft` / `--info-soft` | `--ok` / `--warning` / `--danger` / `--info` |
 
 ### パレット
 

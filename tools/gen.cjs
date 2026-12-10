@@ -12,7 +12,7 @@ var PAL=[
  {id:'moegi',name:'萌黄',en:'Moegi',h:115,cf:.7,tint:.5},
  {id:'sumi',name:'墨',en:'Sumi',h:80,cf:0,tint:.15,accL:.30,accLd:.88,inkL0:.28}
 ];
-var ORDER=['--bg','--surface','--surface-2','--surface-3','--ink','--muted','--line','--switch-off','--accent','--accent-soft','--accent-ink','--on-accent','--focus','--notice-head','--ok','--ok-soft','--danger','--danger-soft','--info','--info-soft'];
+var ORDER=['--bg','--surface','--surface-2','--surface-3','--ink','--muted','--line','--switch-off','--accent','--accent-soft','--accent-ink','--on-accent','--focus','--notice-head','--ok','--ok-soft','--warning','--warning-soft','--danger','--danger-soft','--info','--info-soft'];
 function decl(o,ind){return ORDER.map(function(k){return ind+k+': '+o[k]+';';}).join('\n');}
 var out={pal:[],css:'',scoped:'',stats:{}};
 var css='/* Kasane palettes — generated. Usage: <html data-accent="ai">. Light, dark (prefers-color-scheme) and data-theme are all handled. */\n';

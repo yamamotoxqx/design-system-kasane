@@ -21,7 +21,7 @@ var Kasane=(function(){
   function fit(L0,dir,mkf,ok){var L=L0,x;for(var i=0;i<90;i++){x=mkf(L);if(ok(x))return {hex:x,L:L,ok:true};L+=dir*.01;if(L<.03||L>.985)break;}
     return {hex:mkf(clamp(L,.03,.985)),L:L,ok:false};}
   function hd(a,b){var d=Math.abs(a-b)%360;return d>180?360-d:d;}
-  var CMAX=0.15,BASE={ok:150,danger:25,info:250},PREF={ok:1,danger:-1,info:-1};
+  var CMAX=0.15,BASE={ok:150,warning:70,danger:25,info:250},PREF={ok:1,warning:-1,danger:-1,info:-1};
 
   function build(p){
     var h=p.h,cf=p.cf,t=p.tint,deep=!!p.deep;
@@ -83,7 +83,7 @@ var Kasane=(function(){
     add('muted','補足の文字',minCr(g('--muted'),[g('--bg'),g('--surface'),g('--surface-2')]),4.5,'req');
     add('line','入力欄の枠・スイッチOFF',cr(g('--line'),g('--surface')),3,'req');
     add('focus','フォーカスのリング',minCr(g('--focus'),[g('--bg'),g('--surface'),g('--surface-2')]),3,'req');
-    var sm=99;['ok','danger','info'].forEach(function(k){sm=Math.min(sm,cr(g('--'+k),g('--'+k+'-soft')));});
+    var sm=99;['ok','warning','danger','info'].forEach(function(k){sm=Math.min(sm,cr(g('--'+k),g('--'+k+'-soft')));});
     add('state','状態色の文字(薄い面の上)',sm,4.5,'req');
     add('fill','アクセントの塗りと面の差',cr(g('--accent'),g('--surface')),3,'ref');
     add('step','面どうしの差(カード/背景)',cr(g('--surface'),g('--bg')),1.08,'ref');

@@ -753,7 +753,7 @@ TOKENS = [('--bg', 'ページの背景'), ('--surface', 'カード、パネル')
           ('--ink', '文字'), ('--muted', '補足の文字'), ('--line', '入力欄の枠、スイッチのオフ'),
           ('--accent', 'アクセントの塗り(主ボタン、チェック、スイッチのオン)'), ('--on-accent', 'アクセントの塗りの上の文字'),
           ('--accent-soft', '薄いアクセントの面'), ('--accent-ink', 'アクセント色の文字、リンク'), ('--focus', 'フォーカスのリング'),
-          ('--ok', '成功の文字'), ('--ok-soft', '成功の面'), ('--danger', 'エラー・削除の文字'), ('--danger-soft', 'エラー・削除の面'),
+          ('--ok', '成功の文字'), ('--ok-soft', '成功の面'), ('--warning', '警告の文字'), ('--warning-soft', '警告の面'), ('--danger', 'エラー・削除の文字'), ('--danger-soft', 'エラー・削除の面'),
           ('--info', '情報の文字'), ('--info-soft', '情報の面')]
 page('color', '色はすべてトークンで指定します。アクセントは9色のパレットから選べて、ライトとダークの値はパレットごとに決まっています。',
   sec('パレット', '<p>押すと、このサイト全体の色が切り替わります。<code>data-accent</code> には、下の英字の名前を書きます。</p><div class="pals">' + pal_btns + '</div>'
@@ -763,7 +763,7 @@ page('color', '色はすべてトークンで指定します。アクセント�
       + table_fixed(['32%', '43%', '25%'], ['トークン', '用途', 'いまの値'], [['<code>%s</code>' % k, d, '<span class="sw"><i style="background:var(%s)"></i><span data-token="%s">%s</span></span>' % (k, k, PAL[0]['light'][k])] for k, d in TOKENS]))
   + sec('アクセントの使い分け', '<p>アクセントには、塗り用と文字用の2つのトークンがあります。黄色や水色のような明るい色は、そのまま文字にすると読めないためです。</p>'
       + code('CSS', '.button-primary { background: var(--accent); color: var(--on-accent); }\n.link           { color: var(--accent-ink); }\n.highlight      { background: var(--accent-soft); color: var(--accent-ink); }'))
-  + sec('状態の色', '<p>成功は緑、エラーは赤、情報は落ち着いた青灰色で、どのパレットでも同じです。文字の色は、対応する <code>-soft</code> の面に重ねて使い、アイコンを必ず添えます。</p>'
+  + sec('状態の色', '<p>成功は緑、警告は琥珀色、エラーは赤、情報は落ち着いた青灰色で、どのパレットでも同じです。文字の色は、対応する <code>-soft</code> の面に重ねて使い、アイコンを必ず添えます。</p>'
       + ex('<span class="k-badge k-badge-ok">%s成功</span>\n<span class="k-badge k-badge-danger">%sエラー</span>\n<span class="k-badge k-badge-info">%s情報</span>' % (I_OK, I_WARN, I_INFO))))
 
 page('typography', '書体は役割で使い分けます。基本は LINE Seed JP で、例外はタイトルと、桁をそろえたい数字だけです。',
@@ -906,7 +906,7 @@ def _cr(a, b):
 def _bad(acc): return min(('#ffffff', '#1a1a1a'), key=lambda c: _cr(c, acc))
 DOCS_EXTRA = ''
 # Docs only: .demo-scope[data-accent] carries one palette's tokens, so several palettes can sit on one page.
-_ORDER = ['--bg', '--surface', '--surface-2', '--surface-3', '--ink', '--muted', '--line', '--accent', '--accent-soft', '--accent-ink', '--on-accent', '--focus', '--notice-head', '--ok', '--ok-soft', '--danger', '--danger-soft', '--info', '--info-soft']
+_ORDER = ['--bg', '--surface', '--surface-2', '--surface-3', '--ink', '--muted', '--line', '--accent', '--accent-soft', '--accent-ink', '--on-accent', '--focus', '--notice-head', '--ok', '--ok-soft', '--warning', '--warning-soft', '--danger', '--danger-soft', '--info', '--info-soft']
 for p in PAL:
     sel = '.demo-scope[data-accent="%s"]' % p['id']
     lt = ';'.join('%s:%s' % (k, p['light'][k]) for k in _ORDER)
