@@ -80,7 +80,7 @@ const RULES = [
   ['muted', ['bg', 'surface', 'surface-2'], 4.5],
   ['accent-ink', ['bg', 'surface', 'surface-2', 'accent-soft'], 4.5],
   ['on-accent', ['accent'], 4.5],
-  ['ok', ['ok-soft'], 4.5], ['danger', ['danger-soft'], 4.5], ['info', ['info-soft'], 4.5],
+  ['ok', ['ok-soft'], 4.5], ['warning', ['warning-soft'], 4.5], ['danger', ['danger-soft'], 4.5], ['info', ['info-soft'], 4.5],
   ['line', ['surface'], 3],
   ['focus', ['bg', 'surface', 'surface-2'], 3],
 ];

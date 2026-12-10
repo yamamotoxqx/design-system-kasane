@@ -128,6 +128,7 @@ JavaScript から色を変えるときは `Kasane.setAccent("ai")`、トース�
 | `--focus` | フォーカスのリング | `:focus-visible` |
 | `--notice-head` | お知らせの見出し | ライトでは文字色、ダークではアクセント色 |
 | `--ok` / `--ok-soft` | 成功の文字 / 面 | 完了、保存しました |
+| `--warning` / `--warning-soft` | 警告の文字 / 面 | 期限が近い、元に戻せない操作の前の注意 |
 | `--danger` / `--danger-soft` | エラー・削除の文字 / 面 | 削除ボタン、入力エラー |
 | `--info` / `--info-soft` | 情報の文字 / 面 | 補足のお知らせ |
 
@@ -139,7 +140,7 @@ JavaScript から色を変えるときは `Kasane.setAccent("ai")`、トース�
 | `--surface-3` | `--ink` |
 | `--accent` | `--on-accent` |
 | `--accent-soft` | `--accent-ink` |
-| `--ok-soft` / `--danger-soft` / `--info-soft` | `--ok` / `--danger` / `--info` |
+| `--ok-soft` / `--warning-soft` / `--danger-soft` / `--info-soft` | `--ok` / `--warning` / `--danger` / `--info` |
 
 ### パレット
 
@@ -976,8 +977,8 @@ document.querySelectorAll('.k-palette input[name="accent"]').forEach((radio) => 
 React と Vue では、`.k-` の HTML を手で組まず、部品のパッケージを使います。出てくる HTML はこの仕様書と同じです。
 
 ```bash
-npm install https://kasane.y-n0.de/v2/kasane-react-2.1.0.tgz   # React 18 以上
-npm install https://kasane.y-n0.de/v2/kasane-vue-2.1.0.tgz     # Vue 3.5 以上
+npm install https://kasane.y-n0.de/v2/kasane-react-2.1.1.tgz   # React 18 以上
+npm install https://kasane.y-n0.de/v2/kasane-vue-2.1.1.tgz     # Vue 3.5 以上
 ```
 
 ```jsx
