@@ -11,5 +11,7 @@
     "html_handling": "auto-trailing-slash",
     "not_found_handling": "404-page"
   },
-  "routes": [{ "pattern": "kasane.y-n0.de", "custom_domain": true }]
+  "routes": [{ "pattern": "kasane.y-n0.de", "custom_domain": true }],
+  // Branches other than main deploy with `npx wrangler preview`, which needs this block (empty is fine).
+  "previews": {}
 }
